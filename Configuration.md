@@ -1,1 +1,2 @@
-Basic Twitch Sound Player was written to store configuration files inside of its own directory. To use it, download the required files from [release section](releases/latest) or entire repository and copy over content of release directory.
+Basic Twitch Sound Player was written to store configuration files inside of its own directory. To use it, download the required files from [https://github.com/SuiMachine/Basic-Twitch-Sound-Player/releases/latest](release section) (note these may be slightly outdated) or [https://github.com/SuiMachine/Basic-Twitch-Sound-Player/archive/master.zip](entire repository) and copy over content of release directory.
+
