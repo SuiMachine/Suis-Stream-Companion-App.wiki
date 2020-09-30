@@ -30,4 +30,4 @@ A better option available for Affiliates and Partners is using **Twitch channel 
 
 ## Configuring redeeming sound as channel reward
 1. First of all make sure you've configured a separate custom reward. This can be done in your [Twitch Dashboard](https://dashboard.twitch.tv/) under **Community / Channel Points**.
-1. Add a custom reward and configure it. Make sure to check fields **Require Viewer to Enter Text** and preferably **Skip Reward Requests Queue** (so it doesn't clatter reward request queue). A good idea might be to set up cooldown limit or at least 1 min (or higher depending on how active chat is). As reward icon you might use a custom icon available in [Release directory](../Release/Twitch_Reward_Images/Sounds)
+1. Add a custom reward and configure it. Make sure to check fields **Require Viewer to Enter Text** and preferably **Skip Reward Requests Queue** (so it doesn't clatter reward request queue). A good idea might be to set up cooldown limit or at least 1 min (or higher depending on how active chat is). As reward icon you might use a custom icon available in [Release directory](../blob/Release/Twitch_Reward_Images/Sounds)
