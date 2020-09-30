@@ -29,7 +29,9 @@ One of the options available is to set up manually an **Output device**. This is
 
 Additionally it's possible to set up **Sound Redemption Logic**. Because not every streamer is going to be an Affiliate or Partner an option is available to set it to **Legacy (command and user cooldowns)**. In this mode, users can use **-SOUND_COMMAND** in a chat. 
 
-A better option available for Affiliates and Partners is using **Twitch channel points** - in this mode a specific channel points reward can be specified (with a text field) that is going to be recognized and used by the program to play the sound. **In both modes the same role requirements are used.** 
+A better option available for Affiliates and Partners is using **Twitch channel points** - in this mode a specific channel points reward can be specified (with a text field) that is going to be recognized and used by the program to play the sound. **In both modes the same role requirements are used.**
+
+Playback volume can and cooldown/delay can be configured using [Command](chat command). Volume can also be set up using the slider in main window of application.
 
 ## Configuring redeeming sound as channel reward
 1. First of all make sure you've configured a separate custom reward. This can be done in your [Twitch Dashboard](https://dashboard.twitch.tv/) under **Community / Channel Points**.
@@ -37,4 +39,3 @@ A better option available for Affiliates and Partners is using **Twitch channel 
 1. Once you have a custom reward set up and enabled. Connect to a chat with program and go to **Sounds -> Sound Database Editor** and open **Sound Playback Settings**.
 1. Now open Twitch chat and use your custom reward (as broadcaster there is no point limit).
 1. Press **Use last Reward ID** to copy over the last used reward ID and set it as reward id to be used when redeeming sounds. <p align="center"><img src="../raw/master/Wiki_Images/Sound_Reward_Settings.png"></p>
-
