@@ -1,4 +1,4 @@
-Once you have your [Connection-Configuration](connection to Twitch) configured you and working, you can proceed to editing your own sound database entries.
+Once you have your [connection to Twitch](Connection-Configuration) configured you and working, you can proceed to editing your own sound database entries.
 
 # Adding entries
 1. Click **Sounds -> Sound Database Editor**.
