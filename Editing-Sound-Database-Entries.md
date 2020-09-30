@@ -1,5 +1,7 @@
 Once you have your [connection to Twitch](Connection-Configuration) configured you and working, you can proceed to editing your own sound database entries.
 
+General settings on how to play sound, volume etc. are stored in **Config.xml** in root directory of the program. Sound database is stored in **SoundDBs\sounds.xml**.
+
 # Adding entries
 <p align="center"><img src="../raw/master/Wiki_Images/Sound_Entry.png"></p>
 
