@@ -2,6 +2,7 @@ Once you have your [connection to Twitch](Connection-Configuration) configured y
 
 # Adding entries
 <p align="center"><img src="../raw/master/Wiki_Images/Sound_Entry.png"></p>
+
 1. Click **Sounds -> Sound Database Editor**.
 1. Click **Add** to add new sound command.
 1. Type in the name of command that is going to be used.
