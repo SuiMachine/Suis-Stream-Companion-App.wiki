@@ -31,7 +31,7 @@ Additionally it's possible to set up **Sound Redemption Logic**. Because not eve
 
 A better option available for Affiliates and Partners is using **Twitch channel points** - in this mode a specific channel points reward can be specified (with a text field) that is going to be recognized and used by the program to play the sound. **In both modes the same role requirements are used.**
 
-Playback volume can and cooldown/delay can be configured using [Command](chat command). Volume can also be set up using the slider in main window of application.
+**Playback volume** can and **cooldown/delay** can be configured using [Command](chat-command). Volume can also be set up using the slider in main window of application.
 
 ## Configuring redeeming sound as channel reward
 1. First of all make sure you've configured a separate custom reward. This can be done in your [Twitch Dashboard](https://dashboard.twitch.tv/) under **Community / Channel Points**.
