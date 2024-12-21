@@ -33,10 +33,3 @@ General settings on how to play sound, volume etc. are stored in **Config.xml** 
 One of the options available is to set up manually an **Output device**. This is useful in cases when a streamer wants to use sound playback, but prefers to **keep a clean track in OBS recording**. This can be achieved using Virtual Cables in a way identical which is used when setting OBS to not record music played by streamer.
 
 **Cooldown/delay** can be configured using [Command](Chat-Commands). Volume can also be set up using the slider in main window of application.
-
-## Configuring redeeming sound as channel reward
-1. First of all make sure you've configured a separate custom reward. This can be done in your [Twitch Dashboard](https://dashboard.twitch.tv/) under **Community / Channel Points**.
-1. Add a custom reward and configure it. Make sure to check fields **Require Viewer to Enter Text** and preferably **Skip Reward Requests Queue** (so it doesn't clatter reward request queue). A good idea might be to set up cooldown limit or at least 1 min (or higher depending on how active chat is). As reward icon you might use a custom icon available in [Release directory](../tree/master/Release/Twitch_Reward_Images/Sounds). Below is an example of such configuration: <p align="center"><img src="../raw/master/Wiki_Images/Channel_Points_Configuration.png"></p>
-1. Once you have a custom reward set up and enabled. Connect to a chat with program and go to **Sounds -> Sound Database Editor** and open **Sound Playback Settings**.
-1. Now open Twitch chat and use your custom reward (as broadcaster there is no point limit).
-1. Press **Use last Reward ID** to copy over the last used reward ID and set it as reward id to be used when redeeming sounds. <p align="center"><img src="../raw/master/Wiki_Images/Sound_Reward_Settings.png"></p>
