@@ -1,3 +1,5 @@
+Since version 2.3 - Basic Twitch Sound Player relies entirely on Twitch's Channel Points - old commands were scrapped.
+
 Once you have your [connection to Twitch](Connection-Configuration) configured you and working, you can proceed to editing your own sound database entries.
 
 General settings on how to play sound, volume etc. are stored in **Config.xml** in root directory of the program. Sound database is stored in `%APPDATA%\BasicTwitchSoundPlayer\Sounds.xml`.
@@ -7,13 +9,14 @@ General settings on how to play sound, volume etc. are stored in **Config.xml** 
 
 1. Click **Sounds -> Sound Database Editor**.
 1. Click **Add** to add new sound command.
-1. Type in the name of command that is going to be used.
-1. Right click in Files field and **Add files** that are going to be used for playback (if there is more than 1 sounds, a random file will be picked each time a command is used). Alternatively files can be also manually dragged and dropped into a field window.
-1. Note that wav, ogg and mp3 files are supported.
-1. In **Requirement** field specify role required in order to play the sound. These are handled in hierarchical order, so selecting **Public** allows every chat user to use the sound command. Selecting **Subscribers / Trusted** allows **Subscribers** and users on **Trusted** list as well as **Moderators** and **Broadcaster** himself/herself. Selecting **Moderators** allows only **Moderators** and **Broadcaster** to use it etc.
-1. You can also fill in additional **Description**, which will be used for exporting sounds.
-1. Make sure to **Save** the the changes.
-1. To test the command as broadcaster you can use -COMMAND_NAME at any time (as long as the program is connected to a chat) regardless of redemption logic.
+1. Type in the reward name.
+1. Type in the Description (Prompt) that will be displayed.
+1. Right click in Files field and **Add files** that are going to be used for playback (if there is more than 1 sounds, a random file will be picked each time a command is used). Alternatively files can be also manually dragged and dropped into a field window. Note that wav, ogg and mp3 files are supported.
+1. Setup a volume at which the sounds will play.
+1. Setup a cost in channel points.
+1. Setup a cooldown (in seconds).
+1. Finally create a reward for Reward ID to be filled in - this has to be done by the bot in order for the bot to be able to handle redemption statuses.
+1. Click OK to save the reward.
 
 # Editing entries
 1. To edit entries go to Sound Database editor and double click on command.
