@@ -9,4 +9,4 @@ To use it, download the required files from [release section](https://github.com
 1. If everything goes correctly, after clicking save the program should connect to specified channel and start monitoring the chat.
 <p align="center"><img src="../raw/master/Wiki_Images/Successful_Connection.png"></p>
 
-Connection configuration and colors are stored in **Config.xml** in root directory of the program.
+Connection configuration and colors are stored in `%APPDATA%\BasicTwitchSoundPlayer\Config.xml` in root directory of the program.
